@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Generated run data
+runs/
+outputs/
+tmp_verify/
+artifacts/
+rubbish/
+*.zip
+
+# Local/editor/system files
+.venv/
+venv/
+*.log
+.DS_Store
+Thumbs.db

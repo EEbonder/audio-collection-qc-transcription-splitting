@@ -1,0 +1,8 @@
+requests>=2.31
+yt-dlp>=2026.03.17
+pytest>=8.0
+websocket-client>=1.8
+openai>=1.0
+tos>=2.8
+rapidfuzz>=3.0
+imageio-ffmpeg>=0.4
